@@ -15,4 +15,5 @@ rep("dark:new at(6982121)", f"dark:new at({P['dir']})")
 discs = "[" + ",".join(P["discs"]) + "]"
 rep("this.model.toggleLight(e)};onEnterWorks01",
     f"this.model.toggleLight(e),e===\"dark\"?this.floor.group.children.forEach((h,c)=>h.material.color.setHex({discs}[c])):this.floor.setColor()}};onEnterWorks01")
+t = t.replace('"/_assets/', '"./_assets/')  # relative URLs for GitHub Pages
 open(DST, "w", encoding="utf-8").write(t); print("js ok", P)

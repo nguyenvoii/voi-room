@@ -87,5 +87,9 @@ secs[4] = content_div(secs[4], lambda l: block(CONTACT[0], CONTACT[1], wrap(reli
 # finally
 secs[5] = sub1(r'(<p class="_text_akfz3_38">).*?(</p>)', lambda m: m.group(1) + "<br>".join(html.escape(x) for x in FINALLY) + m.group(2), secs[5])
 secs[5] = sub1(r'(<p class="_copyright_akfz3_24">).*?(</p>)', lambda m: m.group(1) + COPY + m.group(2), secs[5])
-open("index.html", "w", encoding="utf-8").write("".join(secs))
+final = "".join(secs)
+# GitHub Pages serves under /voi-room/, so no root-absolute URLs
+final = final.replace('"/_assets/', '"./_assets/').replace('"/_resources/', '"./_resources/')
+final = re.sub(r'<link rel="icon"[^>]*>', '', final)
+open("index.html", "w", encoding="utf-8").write(final)
 print("ok", len("".join(secs)))

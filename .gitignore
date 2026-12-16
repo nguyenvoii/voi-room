@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 shot.png
 tmp-*
+# pristine copies of the original author files are kept locally only (see README)
+*.orig.*
+index.orig.html
