@@ -1,0 +1,25 @@
+CREDITS - Phong 3D ca nhan cua Phi (dung rieng, khong dang cong khai)
+
+Mo hinh phong, bo cuc va code trang (goc)
+  Tac gia : bokoko33 (Kamaboko)
+  Nguon   : https://room.bokoko33.me/  (room.glb, HTML/CSS/JS, video + anh tren man hinh)
+  Ghi chu : Ban dung lai tu tac pham cua tac gia, chi dung ca nhan tren may cua toi.
+            Chua duoc tac gia cho phep dang cong khai. Neu muon dang len mang,
+            phai xin phep tac gia truoc.
+  Thay doi: doi bang mau tu hong sang xanh (#7EA6E0, #B7A9E8, #86CDB0), doi chu noi dung,
+            doi mau video/anh tren man hinh, them cay dan + chan dan.
+
+Chan dan (thu nghiem, hien khong dung)
+  This work is based on "Guitar Stand"
+  (https://sketchfab.com/3d-models/guitar-stand-315381924aac4f38b86accbb82cabdbd)
+  by fionakelpe (https://sketchfab.com/fionakelpe)
+  licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  Thay doi: doi ty le, ghep voi cay dan.
+
+Cay dan
+  Da thu dat vao phong nhung KHONG dung trong ban hien tai va KHONG co trong repo nay
+  (nguon/giay phep cua file .blend chua ro).
+
+Ma nguon viewer thu nghiem (khong dung trong ban hien tai)
+  Ban tai tao cua Andrew Woan - MIT License
+  https://github.com/andrewwoan/abigail-bloom-portolio-bokoko33

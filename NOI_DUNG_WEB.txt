@@ -1,0 +1,51 @@
+NOI DUNG TRANG WEB - Voi's Room
+(trich tu index.html, cap nhat 2026-12-16)
+
+PHAN DAU
+  Loi chao     : Welcome to my room
+  Tieu de lon  : Voi's Room
+  Dong mo ta   : Software Development Student
+  Chu lon ben phai: NGUYEN VOI / PORTFOLIO
+
+01. ABOUT ME
+
+  [Tieu de nho] A little about me
+  I'm Nguyen Anh Phi, an IT student at FPT Polytechnic (2024–2027), based in Hanoi, Vietnam.
+
+  [Tieu de nho] Things I enjoy
+  I enjoy watching anime, playing electric guitar, listening to Japanese music, and reading light novels. Sword Art Online and its music are among my favourites. I also like cycling around Hanoi at night.
+
+  [Tieu de nho] Skills & languages
+  I work with Java, Spring Boot, React, Next.js, TypeScript, Tailwind CSS, and SQL. I speak Vietnamese natively and English at IELTS 6.0.
+
+02. MY WORKS (khoi 1)
+
+  [Tieu de nho] Web projects
+  A selection of personal and collaborative projects, including Stayly, a boarding-house management system, a landing page for an insurance consultant, and an interactive portfolio built with GSAP.
+
+  [Nut] "View GitHub" -> https://github.com/nguyenvoii
+
+02. MY WORKS (khoi 2 = Music)
+
+  [Tieu de nho] What I listen to
+  I mostly listen to Japanese rock and anime soundtracks, especially music from Sword Art Online. My favourite artists include LiSA, ReoNa, Kenshi Yonezu, and DIAMOND DUST. unlasting by LiSA is my favourite song.
+
+  [Tieu de nho] Playing guitar
+  I play electric guitar in my free time, mostly learning anime songs and Japanese rock.
+
+  [Tieu de nho] My gear
+  You can find the guitars, equipment, and accessories I use on my Equipboard profile.
+
+  [Nut] "View my gear" -> https://equipboard.com/nguyen_voi
+
+03. CONTACT
+
+  [Tieu de nho] Get in touch
+  Feel free to reach out if you'd like to discuss a project, share an idea, or simply say hello.
+
+  [Nut] "Email me" -> mailto:phinath08326@gmail.com
+
+04. FINALLY
+  Thanks for visiting my room.
+  © 2026 Nguyen Voi. Original room design by bokoko33.
+
